@@ -30,7 +30,7 @@ Usually you shouldn't need to change these, but if you're interested in some dee
 | yz_no_dispose           | false   | If true, the script will be blocked from disposing of any item (selling, pulverizing, clan stash, etc. You'll need to do all inventory management manually. |
 | yz_always_daily_dungeon | false   | After picking up the hero keys, if true it'll still get the daily dungeon rewards each day. |
 | yz_do_lovetunnel        | true    | If true, and if you have the LOVE Tunnel, will try to get things and fight folks. Set to false if you're trying to get the password. |
-
+| yz_shower_temp          | mainstat | Use this temp when taking VIP showers. Can use a stat (or 'mainstat') or the actual temp ('hot', etc) |
 
 ## Action flags
 You can add some additional actions from the script with these options. Most of these will add additional turns to your run, but if you're wanting to do some additional things besides simply ascending, you can ask the script to.
