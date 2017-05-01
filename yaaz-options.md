@@ -1,5 +1,7 @@
 To change any of these flags, set the variable in the gCLI like so: `set yz_100familiar=mosquito`
 
+If you want to see what a flag is set to, use something like: `prefref yz_100familiar`. If nothing comes back, the script will use the default.
+
 ## Primary options
 These options will change the various behaviors of how yaaz works.
 
