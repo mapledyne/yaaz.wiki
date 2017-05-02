@@ -1,5 +1,18 @@
 There are a handful of helper functions that exist throughout yaaz to make other scripting easier.
 
+# Inventory
+
+### Have()
+
+You can use `have(item)` to easily check if the player has something. This checks their current inventory and, if appropriate, their current equipment. It is often easier (and more readable) than checking `item_amount($item[baseball]) > 0`, though is functionally similar.
+
+Example:
+
+    if (have($item[bottle of goofballs]))
+    {
+        log("You have some goofballs!);
+    }
+
 # Printing
 
 ### Progress bars
